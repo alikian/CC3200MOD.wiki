@@ -7,7 +7,7 @@ Here is breakout featured:
  - A CC3200MOD onboard
  - MCP73871 for LiPo Battery charger and Guage
  - TPS63001 High Efficient Single Inductor Buck-Boost Converter
- - FT2232D for FTDI
+ - FT2232D as FTDI for flashing
 
 Please be advise this break out doesn't include JTAG emulator at this time in order to save space.
 
