@@ -6,7 +6,7 @@ Here is breakout featured:
 
  - A CC3200MOD onboard
  - MCP73871 for LiPo Battery charger and Guage
- - 
+ - TPS63001 High Efficient Single Inductor Buck-Boost Converter
 
 
 ![](https://raw.githubusercontent.com/alikian/CC3200MOD/master/Mini.png)
