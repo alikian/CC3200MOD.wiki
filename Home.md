@@ -8,5 +8,11 @@ Here is breakout featured:
  - MCP73871 for LiPo Battery charger and Guage
  - TPS63001 High Efficient Single Inductor Buck-Boost Converter
 
-
 ![](https://raw.githubusercontent.com/alikian/CC3200MOD/master/Mini.png)
+
+CC3200MOD Eagle library is in lib/cc3200mod.lbr
+
+The library for CC3200 Module on aliexpress is lib/CC3200MODBRD.lbr
+
+You can find it on aliexpress
+http://www.aliexpress.com/item/5pcs-lot-CC3200-embedded-Wi-Fi-wireless-module-free-shipping/32274580278.html 
