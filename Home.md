@@ -13,7 +13,7 @@ Please be advise this break out doesn't include JTAG emulator at this time in or
 
 ![](https://raw.githubusercontent.com/alikian/CC3200MOD/master/Mini.png)
 
-The gerber files also share on OSH Park: [OSH Park](https://oshpark.com/shared_projects/sykA4iAr)
+The gerber files also share on OSH Park: [OSH Park](https://oshpark.com/shared_projects/eKIFiWTS)
 
 CC3200MOD Eagle library is:
 https://github.com/alikian/CC3200MOD/blob/master/lib/cc3200mod.lbr
