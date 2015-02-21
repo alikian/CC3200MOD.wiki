@@ -1,4 +1,4 @@
-Here are libraries for:
+The libraries for following CC3200MOD are available 
 
 - CC3200MOD
 - CC3200 Module
